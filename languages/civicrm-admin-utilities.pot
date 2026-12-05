@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the CiviCRM Admin Utilities plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: CiviCRM Admin Utilities 1.1.2a\n"
+"Project-Id-Version: CiviCRM Admin Utilities 1.1.3a\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/civicrm-admin-utilities\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-20T23:13:06+00:00\n"
+"POT-Creation-Date: 2026-12-05T19:33:19+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: civicrm-admin-utilities\n"
@@ -27,8 +27,8 @@ msgstr ""
 #: includes/civicrm-admin-utilities-multisite.php:485
 #: includes/civicrm-admin-utilities-multisite.php:507
 #: includes/civicrm-admin-utilities-multisite.php:569
-#: includes/civicrm-admin-utilities-single.php:923
-#: includes/civicrm-admin-utilities-single.php:2393
+#: includes/civicrm-admin-utilities-single.php:926
+#: includes/civicrm-admin-utilities-single.php:2455
 msgid "CiviCRM Admin Utilities"
 msgstr ""
 
@@ -205,6 +205,18 @@ msgstr ""
 #: assets/templates/metaboxes/site-metabox-admin-bar.php:37
 #, php-format
 msgid "There is no permission or capability that can be checked to find out if a user has access to the \"Manage Groups\" screen. Check this to hide the menu item. More granular permissions can be applied via the %s filter if they are required, for example, on a per-user basis."
+msgstr ""
+
+#: assets/templates/metaboxes/site-metabox-admin-bar.php:47
+msgid "CiviCRM Menu Search"
+msgstr ""
+
+#: assets/templates/metaboxes/site-metabox-admin-bar.php:50
+msgid "Include CiviCRM menu items in the WordPress command palette."
+msgstr ""
+
+#: assets/templates/metaboxes/site-metabox-admin-bar.php:51
+msgid "Use Menu in the admin bar or Ctrl+K / ⌘K. Requires WordPress 6.9 or later."
 msgstr ""
 
 #: assets/templates/metaboxes/site-metabox-afform.php:29
@@ -570,8 +582,8 @@ msgstr ""
 #: includes/admin/multidomain/class-admin-multidomain-page-site.php:555
 #: includes/civicrm-admin-utilities-multisite.php:709
 #: includes/civicrm-admin-utilities-multisite.php:836
-#: includes/civicrm-admin-utilities-single.php:817
-#: includes/civicrm-admin-utilities-single.php:1183
+#: includes/civicrm-admin-utilities-single.php:820
+#: includes/civicrm-admin-utilities-single.php:1186
 msgid "Settings"
 msgstr ""
 
@@ -653,8 +665,8 @@ msgid "Domains"
 msgstr ""
 
 #: includes/admin/multidomain/class-admin-multidomain-page-network.php:281
-#: includes/civicrm-admin-utilities-multisite.php:1176
-#: includes/civicrm-admin-utilities-multisite.php:1248
+#: includes/civicrm-admin-utilities-multisite.php:1179
+#: includes/civicrm-admin-utilities-multisite.php:1251
 msgid "You do not have permission to access this page."
 msgstr ""
 
@@ -761,8 +773,8 @@ msgstr ""
 #: includes/civicrm-admin-utilities-multisite.php:465
 #: includes/civicrm-admin-utilities-multisite.php:484
 #: includes/civicrm-admin-utilities-multisite.php:506
-#: includes/civicrm-admin-utilities-single.php:796
-#: includes/civicrm-admin-utilities-single.php:816
+#: includes/civicrm-admin-utilities-single.php:799
+#: includes/civicrm-admin-utilities-single.php:819
 msgid "CiviCRM Admin Utilities: Settings"
 msgstr ""
 
@@ -775,7 +787,7 @@ msgid "CiviCRM Network Settings"
 msgstr ""
 
 #: includes/civicrm-admin-utilities-multisite.php:846
-#: includes/civicrm-admin-utilities-single.php:1208
+#: includes/civicrm-admin-utilities-single.php:1211
 msgid "CiviCRM Access"
 msgstr ""
 
@@ -784,27 +796,27 @@ msgid "CiviCRM Admin Appearance"
 msgstr ""
 
 #: includes/civicrm-admin-utilities-multisite.php:866
-#: includes/civicrm-admin-utilities-single.php:1230
+#: includes/civicrm-admin-utilities-single.php:1233
 msgid "CiviCRM Stylesheets"
 msgstr ""
 
 #: includes/civicrm-admin-utilities-multisite.php:876
-#: includes/civicrm-admin-utilities-single.php:1240
+#: includes/civicrm-admin-utilities-single.php:1243
 msgid "CiviCRM Contacts &amp; WordPress Users"
 msgstr ""
 
 #: includes/civicrm-admin-utilities-multisite.php:886
-#: includes/civicrm-admin-utilities-single.php:1250
+#: includes/civicrm-admin-utilities-single.php:1253
 msgid "Admin Bar Options"
 msgstr ""
 
 #: includes/civicrm-admin-utilities-multisite.php:896
-#: includes/civicrm-admin-utilities-single.php:1260
+#: includes/civicrm-admin-utilities-single.php:1263
 msgid "Post Type Options"
 msgstr ""
 
 #: includes/civicrm-admin-utilities-multisite.php:906
-#: includes/civicrm-admin-utilities-single.php:1280
+#: includes/civicrm-admin-utilities-single.php:1283
 msgid "Other Fixes"
 msgstr ""
 
@@ -820,81 +832,89 @@ msgctxt "Users per page (screen options)"
 msgid "Users"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:516
-#: includes/civicrm-admin-utilities-single.php:2203
+#: includes/civicrm-admin-utilities-single.php:519
+#: includes/civicrm-admin-utilities-single.php:2243
 msgid "CiviCRM"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:797
+#: includes/civicrm-admin-utilities-single.php:800
 msgid " Admin Utilities"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:945
+#: includes/civicrm-admin-utilities-single.php:948
 msgid "Site Settings: For further information about using CiviCRM Admin Utilities, please refer to the readme.txt file that comes with this plugin."
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:1220
+#: includes/civicrm-admin-utilities-single.php:1223
 msgid "CiviCRM Backend Appearance"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:1270
+#: includes/civicrm-admin-utilities-single.php:1273
 msgid "Form Builder Blocks"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:1293
+#: includes/civicrm-admin-utilities-single.php:1296
 msgid "Shortcuts"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2225
+#: includes/civicrm-admin-utilities-single.php:2265
 msgid "CiviCRM Dashboard"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2234
+#: includes/civicrm-admin-utilities-single.php:2274
 msgid "All Contacts"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2243
+#: includes/civicrm-admin-utilities-single.php:2283
 msgid "Advanced Search"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2272
+#: includes/civicrm-admin-utilities-single.php:2293
+msgid "SearchKit"
+msgstr ""
+
+#: includes/civicrm-admin-utilities-single.php:2304
+msgid "Form Builder"
+msgstr ""
+
+#: includes/civicrm-admin-utilities-single.php:2334
 msgid "Manage Groups"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2284
+#: includes/civicrm-admin-utilities-single.php:2346
 msgid "Contribution Dashboard"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2297
+#: includes/civicrm-admin-utilities-single.php:2359
 msgid "Membership Dashboard"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2310
+#: includes/civicrm-admin-utilities-single.php:2372
 msgid "Events Dashboard"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2323
+#: includes/civicrm-admin-utilities-single.php:2385
 msgid "Mailings Sent and Scheduled"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2336
+#: includes/civicrm-admin-utilities-single.php:2398
 msgid "Report Listing"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2349
+#: includes/civicrm-admin-utilities-single.php:2411
 msgid "Cases Dashboard"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2361
+#: includes/civicrm-admin-utilities-single.php:2423
 msgid "Admin Console"
 msgstr ""
 
-#: includes/civicrm-admin-utilities-single.php:2372
+#: includes/civicrm-admin-utilities-single.php:2434
 msgid "Manage Extensions"
 msgstr ""
 
 #. translators: %s: The Contact's first name
-#: includes/civicrm-admin-utilities-single.php:2697
+#: includes/civicrm-admin-utilities-single.php:2759
 #, php-format
 msgid "Hi %s, welcome to CiviCRM"
 msgstr ""
@@ -953,6 +973,10 @@ msgid "%s post by this author"
 msgid_plural "%s posts by this author"
 msgstr[0] ""
 msgstr[1] ""
+
+#: includes/classes/civicrm/class-civicrm-command-palette.php:176
+msgid "Menu"
+msgstr ""
 
 #: includes/classes/civicrm/class-civicrm-theme.php:488
 #: includes/classes/civicrm/class-civicrm-theme.php:598
