@@ -1338,6 +1338,44 @@ CiviCRM Dashboard.
 	content: '\f0d8';
 }
 
+/* Dashlets after 6.20.0. */
+#civicrm-dashboard .crm-dashlet:has(details) {
+	margin-bottom: var(--crm-padding-reg);
+}
+
+#civicrm-dashboard crm-dashlet:has(details) {
+	--crm-dashlet-padding: 0;
+}
+
+.crm-container .crm-dashlet crm-dashlet > details {
+	margin-bottom: 0;
+}
+
+#civicrm-dashboard .crm-dashlet-actions {
+	padding-top: 16px;
+}
+
+#civicrm-dashboard .crm-dashlet-actions > a {
+	height: 1.62rem;
+	width: 1.62rem;
+	padding: 0;
+	padding-top: 0.25rem;
+	font-size: 14px;
+	text-align: center;
+}
+
+.crm-container .crm-dashlet-actions .crm-i.fa-times {
+	color: var(--crm-icon-danger-color);
+}
+
+#civicrm-dashboard summary.crm-dashlet-header {
+	padding-left: 12px;
+}
+
+#civicrm-dashboard summary.crm-dashlet-header h3 {
+	padding-left: 4px;
+}
+
 
 
 /* Pad content area in all dashlets. */
