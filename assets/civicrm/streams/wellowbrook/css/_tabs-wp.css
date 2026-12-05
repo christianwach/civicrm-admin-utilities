@@ -228,6 +228,7 @@ WordPress style Panels.
 
 /* Raise Main Panel under bottom pixel of Tabs */
 .crm-container #bootstrap-theme > div[role="tabpanel"],
+.crm-container #bootstrap-theme > .panel > div[role="tabpanel"],
 .crm-container .ui-tabs > div[role="tabpanel"],
 .crm-container #bootstrap-theme > div[ng-show="$ctrl.tab === 'segment'"],
 #mainTabContainer .ui-tabs-panel,
@@ -237,6 +238,7 @@ WordPress style Panels.
 
 /* Panels need a border. */
 .crm-container #bootstrap-theme > div[role="tabpanel"],
+.crm-container #bootstrap-theme > .panel > div[role="tabpanel"],
 .crm-container #bootstrap-theme > div[ng-show="$ctrl.tab === 'segment'"],
 .crm-container .ui-tabs .ui-tabs-panel {
 	border: var(--crm-contact-panel-border);
