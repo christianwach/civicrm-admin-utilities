@@ -97,6 +97,10 @@ Tables.
 	margin-bottom: 0;
 }
 
+#search-status {
+	padding: 0;
+}
+
 #search-status table.form-layout-compressed {
 	background: var(--crm-container-bg-color);
 	width: auto;
