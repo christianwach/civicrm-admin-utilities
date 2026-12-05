@@ -78,6 +78,11 @@ Network Administrators can now set site defaults for any further activations of 
 
 == Changelog ==
 
+= 1.1.3 =
+
+* Add CiviCRM menu search to the WordPress command palette
+* Misc style fixes for recent versions of CiviCRM
+
 = 1.1.2 =
 
 * Introduce "Wellow Brook" RiverLea Stream as a replacement for the Radstock Theme
