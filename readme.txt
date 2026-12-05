@@ -78,6 +78,10 @@ Network Administrators can now set site defaults for any further activations of 
 
 == Changelog ==
 
+= 1.1.4 =
+
+* Recovery release from corrupted SVN commit
+
 = 1.1.3 =
 
 * Add CiviCRM menu search to the WordPress command palette
