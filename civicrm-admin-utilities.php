@@ -6,7 +6,7 @@
  * Description:       Optionally modifies CiviCRM's behaviour and appearance in single site and multisite installs.
  * Plugin URI:        https://github.com/christianwach/civicrm-admin-utilities
  * GitHub Plugin URI: https://github.com/christianwach/civicrm-admin-utilities
- * Version:           1.1.4
+ * Version:           1.1.5a
  * Author:            Christian Wach
  * Author URI:        https://haystack.co.uk
  * License:           GPLv2 or later
@@ -35,7 +35,7 @@
 defined( 'ABSPATH' ) || exit;
 
 // Set our version here.
-define( 'CIVICRM_ADMIN_UTILITIES_VERSION', '1.1.4' );
+define( 'CIVICRM_ADMIN_UTILITIES_VERSION', '1.1.5a' );
 
 // Store reference to this file.
 if ( ! defined( 'CIVICRM_ADMIN_UTILITIES_FILE' ) ) {
