@@ -32,9 +32,19 @@
 
 	</rule>
 
+	<!-- WordPress text domain. -->
 	<rule ref="WordPress.WP.I18n">
 		<properties>
 			<property name="text_domain" value="civicrm-admin-utilities" />
+		</properties>
+	</rule>
+
+	<!-- Allow CiviCRM capabilities. -->
+	<rule ref="WordPress.WP.Capabilities">
+		<properties>
+			<property name="custom_capabilities" type="array">
+				<element value="access_civicrm" />
+			</property>
 		</properties>
 	</rule>
 
